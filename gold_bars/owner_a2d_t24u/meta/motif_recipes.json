@@ -1,0 +1,129 @@
+{
+ "_about":"Owner A-scheme 2D gold motif recipes (Daniel t24u/t25u/t27u). Measured from pptx XML + 200-dpi LO previews. Craft targets only; quality first, efficient and accurate; <1h batches = capability hint, not a deadline.",
+ "_sources": {
+  "att_13_27349d3a548d.pptx": "Figure F2 block diagrams CoPEM SIL / CoDAIC co-simulation (1704 shapes, densest)",
+  "att_6_293369e04bd6.pptx": "Figure C1 integrated architecture (887 shapes)",
+  "att_9_8b680fbc622b.pptx": "Figure D2 comparative results charts (696 shapes)",
+  "att_2_4e5de3383e41.pptx": "Fig 5 geometry/index/charts (592 shapes; has raster photo/road-scene images)",
+  "att_4_92970599435c.pptx": "Figure A2 positioning of prior work (585 shapes)"
+ },
+ "palette": {
+  "text_ink": "1F2328 / 2B2E33",
+  "flow_arrow_navy": "2E4A6B (secondary 3D5E8D, 4A90D9)",
+  "card_fill_cool_blue": {
+   "fill": "EEF4FA / F7FAFD",
+   "line": "C7D8E8 / A9C3DA"
+  },
+  "card_fill_warm_cream": {
+   "fill": "F8F2EA / FCF9F5",
+   "line": "E3D3C0 / D9CBB8"
+  },
+  "card_fill_green": {
+   "fill": "grad F5FAF6->E5F0E6",
+   "line": "C3D9C6"
+  },
+  "card_fill_peach": {
+   "fill": "grad FDF4EF->FBE7DC / inner FBF1EB",
+   "line": "E8B8A2 / F3DDD0"
+  },
+  "card_fill_lavender": {
+   "fill": "grad F8F6FB->EAE5F3",
+   "line": "CBC1E0"
+  },
+  "section_pill_tabs": {
+   "inputs_blue": "~6A8CAF slate blue",
+   "TRUST": "brick red ~B5524E",
+   "LEARN": "sage green ~6F8F6A",
+   "CERTIFY": "violet ~7C6FA8",
+   "BOUND": "steel blue ~5F86B5",
+   "ACTUATE": "teal"
+  },
+  "foliage_greens": [
+   "86B47A",
+   "9CC28B",
+   "7FAA74",
+   "ADC9A1",
+   "9DBF91",
+   "C1D6B8"
+  ],
+  "tree_trunk": "7A6250",
+  "bar_series": [
+   "5B8DBE blue",
+   "7FA37B green",
+   "E0A85A amber",
+   "D98C8C rose",
+   "B5655F brick"
+  ],
+  "warning": "D8473F red",
+  "rule": "Pastel = fills; saturated = only section tabs, bars, key highlights. Never saturated fills on big cards."
+ },
+ "card_grid": {
+  "shape": "roundRect for every card; corner radius ~4.2-5.9 pt (att_13) / 5.1 pt (att_6, att_9); pills/tabs adj=50000 (full pill)",
+  "border": "0.34-0.51 pt, tinted same hue as fill but darker; no shadow (outerShdw=0 everywhere)",
+  "fill": "very light pastel or subtle 2-stop vertical gradient (lighter top)",
+  "nesting": "panel frame -> section card -> inner mini-card -> icon+label; 3 nesting levels typical (att_13 (a) column: frame > 4 stacked cards > vehicle/battery sub-cards)",
+  "equal_siblings": "sibling cards in a row share y, height, corner radius and border weight; gutters uniform",
+  "section_tab": "rounded pill centered on the card top edge, white bold text, saturated fill; tells the stage (INPUTS/TRUST/LEARN/CERTIFY/BOUND/ACTUATE)",
+  "panel_badge": "small dark rounded-square badge with white letter (a)(b)(c) top-left of panel (att_2, att_9); FBG uses plain bold (a)(b)(c)"
+ },
+ "icon_recipes": {
+  "car_rear_view": {
+   "parts": 18,
+   "signature": "custGeom 8 + ellipse 4 + rect 4 + roundRect 2",
+   "layers": [
+    "body silhouette custGeom (light grey/white, darker outline ~5A616B)",
+    "roof/rear window (dark slate 2B2E33/3D4652)",
+    "bumper + plate rects",
+    "2 wheels ellipse + hub ellipse",
+    "tail lights red D8473F",
+    "headlight glow cream FFF3C4"
+   ],
+   "reuse": "same car asset repeated/scaled (att_6 x7, att_4, att_5, att_9, att_13)"
+  },
+  "tree_foliage_strip": {
+   "parts": "~3 per tree: trunk rect 7A6250 + 2-3 overlapping canopy polygons/ellipses in 3-4 green tints",
+   "use": "background scenery strips behind roads; low contrast"
+  },
+  "road_scene": "gradient grey road rect (D8DCE1->C6CCD3) + white dashed lane lines + buildings skyline as pale blue-grey rects",
+  "shield_check": "shield outline navy + inner check / car; gradient fill light->mid blue",
+  "neural_net": "nodes = filled circles in 2-3 hues (blue/purple/orange) + thin connecting lines; 2-3 columns",
+  "battery_cell": "roundRect green body + small cap rect + gradient highlight + lightning bolt",
+  "document_magnifier": "page rect with folded corner + 3-4 text lines + magnifier circle+handle",
+  "brake_disc": "concentric ellipse grey gradient + red caliper sector",
+  "antenna_tower": "lattice triangle custGeom + 2-3 concentric arc waves blue",
+  "curve_inset": "mini axes L-shape + 1-3 smooth curves + translucent band under curve",
+  "min_layers_rule": "a 精致 icon has >=3 layers (base fill, mid detail, highlight/outline) and >=6 primitive parts; flat single-color glyph or emoji = FAIL"
+ },
+ "stroke_roles": {
+  "card_border": "0.34-0.51 pt",
+  "icon_outline": "0.21-0.42 pt",
+  "connector_flow": "0.5-0.75 pt navy 2E4A6B",
+  "axis": "~1.0-1.4 pt near-black",
+  "grid/lane": "0.25-0.4 pt light grey",
+  "att_2_exception": "page-size 15.5in canvas -> borders 0.95 pt, corners ~11 pt (scale with canvas)"
+ },
+ "connector_patterns": {
+  "arrowhead": "gold files contain NO a:ln headEnd/tailEnd; arrowheads are small filled triangular custGeom polygons (~3.0-3.7 pt) at line ends, navy 2E4A6B -> native PPT headEnd/tailEnd (t19u) must reproduce this look; do not copy the freeform-triangle construction",
+  "bus_merge": "two sibling cards drop vertical lines into one horizontal bus, then one arrow down into next card (att_13 Vehicle+Battery -> V2X)",
+  "vertical_chain": "stacked cards linked by short downward arrows centered on card width",
+  "horizontal_pipeline": "icon -> arrow -> icon row at bottom of each column (att_13 controller stacks, 4-5 stages)",
+  "elbow": "L/Z elbows between columns; curved thin connector for feedback loops",
+  "wireless": "concentric arc waves from antenna (no arrowhead) = communication link",
+  "completeness": "every ORIG edge inventoried once; t23u workflow-edges-complete"
+ },
+ "chart_recipes_att9_att2": {
+  "bar": "flat pastel/mid bars, no outline or thin same-hue outline; value label on top/right in bold dark; one shared label size",
+  "pictogram_rows": "row = condition label (f/N = k/6) + 3 small car icons (faulty cars tinted red) + horizontal bar + % columns",
+  "highlight_row": "orange rounded outline around the key condition row",
+  "timeline_lanes": "left row labels with tiny icons (eye/car) + pastel rounded lane bars + vertical dashed event lines + top time axis",
+  "formula_chips": "stacked pastel rounded chips each holding one OMML formula (att_2 panel a: lavender/blue/pink/green chips)",
+  "axis": "thin axis + outward ticks; outward axis arrows per axis_arrows_outward gold bar"
+ },
+ "typography": {
+  "family": "Arial (body/labels) + Cambria Math (OMML)",
+  "small_canvas_6in(att_13/6/9)": "title 8.5-10 pt bold; card title 6.5-7.5 pt bold; body/caption 5-6.5 pt",
+  "large_canvas_15in(att_2)": "14 pt dominant; 11.5-19 pt range",
+  "rule": "use role ratios, not absolute pt; bold for titles and key numbers; italic only for variables"
+ },
+ "raster_note": "att_2 (10 media) and att_9 (6 media) embed raster images (photos / road-scene illustrations). For FBG A-PPT: real photo slots stay EMPTY for Daniel; illustrated road scenes should be rebuilt as vectors where feasible."
+}

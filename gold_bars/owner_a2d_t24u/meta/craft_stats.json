@@ -1,0 +1,610 @@
+[
+  {
+    "file": "att_10_44c9c80fd4cc.pptx",
+    "cxnSp": 68,
+    "dash": 0,
+    "roundRect": 49,
+    "omml_hits": 0,
+    "stroke_emu_p50": 5395,
+    "stroke_unique": 19,
+    "n_strokes": 182,
+    "top_fonts": [
+      [
+        "Arial",
+        48
+      ]
+    ],
+    "font_pt_unique": [
+      6.5,
+      7.0,
+      7.5,
+      12.5
+    ],
+    "n_fill_colors": 154,
+    "sample_colors": [
+      "1F2328",
+      "E9EFF5",
+      "F6F8FA",
+      "C7D3E0",
+      "C4D0DE",
+      "C6D2DF",
+      "B8C7D8",
+      "B8C7D7",
+      "C0CDDC",
+      "C2CFDD",
+      "CFD9E5",
+      "C9D5E1",
+      "CED8E4",
+      "C1CEDC",
+      "C9D4E1",
+      "CAD5E1",
+      "BCCADA",
+      "CBD6E2"
+    ]
+  },
+  {
+    "file": "att_11_3ccda8d40468.pptx",
+    "cxnSp": 17,
+    "dash": 0,
+    "roundRect": 15,
+    "omml_hits": 0,
+    "stroke_emu_p50": 6474,
+    "stroke_unique": 17,
+    "n_strokes": 82,
+    "top_fonts": [
+      [
+        "Arial",
+        16
+      ]
+    ],
+    "font_pt_unique": [
+      8.0,
+      8.5,
+      9.0,
+      10.5,
+      12.0
+    ],
+    "n_fill_colors": 81,
+    "sample_colors": [
+      "1F2328",
+      "FBE3CF",
+      "FFFFFF",
+      "EEF3F7",
+      "C3D1E0",
+      "CCD8E5",
+      "C7D4E2",
+      "BACADB",
+      "CEDAE6",
+      "CAD6E3",
+      "C9D6E3",
+      "C4D1E0",
+      "D2DCE8",
+      "C9D5E3",
+      "C5D2E1",
+      "D2DCE7",
+      "E4E9E2",
+      "7A6250"
+    ]
+  },
+  {
+    "file": "att_12_9bfca10ab077.pptx",
+    "cxnSp": 25,
+    "dash": 0,
+    "roundRect": 70,
+    "omml_hits": 0,
+    "stroke_emu_p50": 5395,
+    "stroke_unique": 10,
+    "n_strokes": 60,
+    "top_fonts": [
+      [
+        "Arial",
+        57
+      ]
+    ],
+    "font_pt_unique": [
+      7.0,
+      7.5,
+      12.0
+    ],
+    "n_fill_colors": 75,
+    "sample_colors": [
+      "1F2328",
+      "E7EAEE",
+      "E1EAF5",
+      "E1EEE5",
+      "F9EADC",
+      "F6DFE1",
+      "E9E5F4",
+      "EDEFF2",
+      "F8F9FA",
+      "DCE6F3",
+      "DCEBE0",
+      "F8E6D6",
+      "F4D9DC",
+      "E5E0F2",
+      "DDEEE0",
+      "F1F2F4",
+      "E7CED1",
+      "FBE3CC"
+    ]
+  },
+  {
+    "file": "att_13_27349d3a548d.pptx",
+    "cxnSp": 189,
+    "dash": 0,
+    "roundRect": 72,
+    "omml_hits": 0,
+    "stroke_emu_p50": 5341,
+    "stroke_unique": 20,
+    "n_strokes": 438,
+    "top_fonts": [
+      [
+        "Arial",
+        54
+      ]
+    ],
+    "font_pt_unique": [
+      4.0,
+      5.0,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0,
+      8.5,
+      9.0
+    ],
+    "n_fill_colors": 256,
+    "sample_colors": [
+      "1F2328",
+      "EEF4FA",
+      "C7D8E8",
+      "5A86B3",
+      "34608C",
+      "FFFFFF",
+      "F7FAFD",
+      "A9C3DA",
+      "EAF0F6",
+      "F6F8FA",
+      "C4CFDB",
+      "CFD8E2",
+      "D0D9E2",
+      "CDD7E1",
+      "C6D1DD",
+      "C4D0DC",
+      "BDCAD7",
+      "CAD4DF"
+    ]
+  },
+  {
+    "file": "att_1_02825adb9a1a.pptx",
+    "cxnSp": 280,
+    "dash": 0,
+    "roundRect": 55,
+    "omml_hits": 0,
+    "stroke_emu_p50": 8662,
+    "stroke_unique": 21,
+    "n_strokes": 444,
+    "top_fonts": [
+      [
+        "Arial",
+        51
+      ],
+      [
+        "Times New Roman",
+        33
+      ]
+    ],
+    "font_pt_unique": [
+      9.0,
+      9.5,
+      10.0,
+      10.5,
+      11.0,
+      11.5,
+      12.5,
+      13.0,
+      13.5,
+      14.0,
+      15.0,
+      17.5
+    ],
+    "n_fill_colors": 109,
+    "sample_colors": [
+      "FAFAFC",
+      "C5C8D0",
+      "454B56",
+      "FFFFFF",
+      "24252B",
+      "AAB0BA",
+      "34363A",
+      "C9D4E9",
+      "F1DED4",
+      "6E7969",
+      "9EAA95",
+      "65705F",
+      "454D40",
+      "464C49",
+      "B7BAC0",
+      "434F59",
+      "E2E4E2",
+      "445C70"
+    ]
+  },
+  {
+    "file": "att_2_4e5de3383e41.pptx",
+    "cxnSp": 391,
+    "dash": 0,
+    "roundRect": 41,
+    "omml_hits": 0,
+    "stroke_emu_p50": 7793,
+    "stroke_unique": 20,
+    "n_strokes": 501,
+    "top_fonts": [
+      [
+        "Times New Roman",
+        79
+      ],
+      [
+        "Arial",
+        5
+      ]
+    ],
+    "font_pt_unique": [
+      11.5,
+      12.0,
+      12.5,
+      12.9,
+      13.5,
+      14.0,
+      14.1,
+      15.0,
+      15.2,
+      16.2,
+      17.5,
+      18.0,
+      19.0
+    ],
+    "n_fill_colors": 171,
+    "sample_colors": [
+      "FBFBFD",
+      "C5C8D0",
+      "454B56",
+      "FFFFFF",
+      "24252B",
+      "E5EAF3",
+      "E0E7F2",
+      "DDE5F1",
+      "DAE2EF",
+      "D7E0EE",
+      "D5DDED",
+      "D5DEEC",
+      "EAEFF7",
+      "E6ECF7",
+      "E4EAF6",
+      "E2E9F5",
+      "E2E8F4",
+      "E1E8F4"
+    ]
+  },
+  {
+    "file": "att_3_d14b02646845.pptx",
+    "cxnSp": 166,
+    "dash": 0,
+    "roundRect": 52,
+    "omml_hits": 0,
+    "stroke_emu_p50": 13855,
+    "stroke_unique": 16,
+    "n_strokes": 273,
+    "top_fonts": [
+      [
+        "Times New Roman",
+        66
+      ],
+      [
+        "Arial",
+        6
+      ]
+    ],
+    "font_pt_unique": [
+      12.0,
+      13.5,
+      14.0,
+      15.0,
+      16.5,
+      17.5,
+      18.0,
+      19.0
+    ],
+    "n_fill_colors": 97,
+    "sample_colors": [
+      "FBFBFD",
+      "C5C8D0",
+      "454B56",
+      "FFFFFF",
+      "24252B",
+      "E3E4EA",
+      "F5E8DF",
+      "92918E",
+      "6E7969",
+      "9EAA95",
+      "65705F",
+      "454D40",
+      "C9B8AC",
+      "434F59",
+      "E2E4E2",
+      "445C70",
+      "BDC9CF",
+      "D9E1E4"
+    ]
+  },
+  {
+    "file": "att_4_92970599435c.pptx",
+    "cxnSp": 50,
+    "dash": 0,
+    "roundRect": 38,
+    "omml_hits": 0,
+    "stroke_emu_p50": 4316,
+    "stroke_unique": 22,
+    "n_strokes": 193,
+    "top_fonts": [
+      [
+        "Arial",
+        35
+      ]
+    ],
+    "font_pt_unique": [
+      7.0,
+      7.5,
+      8.0,
+      8.5,
+      9.0,
+      14.0
+    ],
+    "n_fill_colors": 138,
+    "sample_colors": [
+      "E3ECF5",
+      "F4F7FA",
+      "B5C4D7",
+      "C1CEDD",
+      "AEBFD3",
+      "BFCCDC",
+      "BDCBDB",
+      "C5D1DF",
+      "BAC9D9",
+      "BBC9DA",
+      "AABCD1",
+      "B7C6D8",
+      "AFC0D3",
+      "B3C3D5",
+      "B0C0D4",
+      "E7ECE5",
+      "7A6250",
+      "86B47A"
+    ]
+  },
+  {
+    "file": "att_5_774dcc3d752e.pptx",
+    "cxnSp": 106,
+    "dash": 0,
+    "roundRect": 48,
+    "omml_hits": 0,
+    "stroke_emu_p50": 5395,
+    "stroke_unique": 24,
+    "n_strokes": 237,
+    "top_fonts": [
+      [
+        "Arial",
+        34
+      ]
+    ],
+    "font_pt_unique": [
+      8.0,
+      9.0,
+      9.5,
+      12.0
+    ],
+    "n_fill_colors": 144,
+    "sample_colors": [
+      "1F2328",
+      "E8EDF3",
+      "F1F6FB",
+      "E8F0F9",
+      "B1C6E0",
+      "E0EAF7",
+      "BCCEE5",
+      "607C9C",
+      "4A6A8E",
+      "FFFFFF",
+      "65809F",
+      "FDF4EE",
+      "FCEDE2",
+      "EDC6AB",
+      "FBE6D6",
+      "EFCEB7",
+      "B38E6F",
+      "A97F5B"
+    ]
+  },
+  {
+    "file": "att_6_293369e04bd6.pptx",
+    "cxnSp": 108,
+    "dash": 0,
+    "roundRect": 56,
+    "omml_hits": 0,
+    "stroke_emu_p50": 4316,
+    "stroke_unique": 24,
+    "n_strokes": 297,
+    "top_fonts": [
+      [
+        "Arial",
+        35
+      ]
+    ],
+    "font_pt_unique": [
+      5.0,
+      5.5,
+      6.5,
+      8.5
+    ],
+    "n_fill_colors": 197,
+    "sample_colors": [
+      "1F2328",
+      "F6F9FC",
+      "E6EEF7",
+      "B9CBE0",
+      "CBD6E2",
+      "C3CFDE",
+      "BCCADA",
+      "CDD7E3",
+      "BECCDB",
+      "CFD9E4",
+      "C0CDDC",
+      "C6D2DF",
+      "CCD6E2",
+      "B8C7D8",
+      "B7C6D7",
+      "CED9E4",
+      "CBD5E2",
+      "CED8E4"
+    ]
+  },
+  {
+    "file": "att_7_813f548d2b48.pptx",
+    "cxnSp": 66,
+    "dash": 0,
+    "roundRect": 52,
+    "omml_hits": 0,
+    "stroke_emu_p50": 5934,
+    "stroke_unique": 24,
+    "n_strokes": 140,
+    "top_fonts": [
+      [
+        "Arial",
+        51
+      ]
+    ],
+    "font_pt_unique": [
+      4.5,
+      5.5,
+      7.0,
+      7.5,
+      8.0,
+      8.5,
+      9.0,
+      14.0,
+      15.5
+    ],
+    "n_fill_colors": 108,
+    "sample_colors": [
+      "1F2328",
+      "E9EBEF",
+      "FBE6EB",
+      "E9B4BF",
+      "B26C69",
+      "A5524E",
+      "FFFFFF",
+      "B5524E",
+      "F4D2CC",
+      "FCEBE0",
+      "EABE9F",
+      "C98E69",
+      "C07A4E",
+      "F4DCC8",
+      "E9F4EC",
+      "ACCFB5",
+      "849C74",
+      "6E8B5C"
+    ]
+  },
+  {
+    "file": "att_8_571637261e41.pptx",
+    "cxnSp": 42,
+    "dash": 0,
+    "roundRect": 87,
+    "omml_hits": 0,
+    "stroke_emu_p50": 7013,
+    "stroke_unique": 12,
+    "n_strokes": 78,
+    "top_fonts": [
+      [
+        "Arial",
+        31
+      ]
+    ],
+    "font_pt_unique": [
+      8.0,
+      8.5,
+      9.5,
+      13.5
+    ],
+    "n_fill_colors": 101,
+    "sample_colors": [
+      "1F2328",
+      "DCE1E8",
+      "C8CFDA",
+      "B4BDCB",
+      "A1ABBC",
+      "8D99AE",
+      "FCEBEB",
+      "FBE6E6",
+      "2B2E33",
+      "B6615D",
+      "864845",
+      "5A616B",
+      "B9BEC6",
+      "C66A66",
+      "3D4652",
+      "6D747D",
+      "FFF3C4",
+      "FFFFFF"
+    ]
+  },
+  {
+    "file": "att_9_8b680fbc622b.pptx",
+    "cxnSp": 39,
+    "dash": 0,
+    "roundRect": 77,
+    "omml_hits": 0,
+    "stroke_emu_p50": 3776,
+    "stroke_unique": 13,
+    "n_strokes": 197,
+    "top_fonts": [
+      [
+        "Arial",
+        56
+      ]
+    ],
+    "font_pt_unique": [
+      4.0,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      8.5,
+      10.0
+    ],
+    "n_fill_colors": 121,
+    "sample_colors": [
+      "1F2328",
+      "FDF7F2",
+      "FBEFE6",
+      "EEDCCF",
+      "E4ECF4",
+      "F5F7F9",
+      "C1CDDB",
+      "C8D3DF",
+      "C7D2DF",
+      "C3CFDC",
+      "CAD5E1",
+      "C0CCDB",
+      "CDD7E2",
+      "CCD7E2",
+      "E6EAE4",
+      "7A6250",
+      "A8C59C",
+      "BDD3B4"
+    ]
+  }
+]

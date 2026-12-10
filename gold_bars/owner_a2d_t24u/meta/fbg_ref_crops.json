@@ -1,0 +1,219 @@
+[
+ {
+  "name": "fig01_C.png",
+  "source": "/workspace/fbg-figures/orig/Fig01.png",
+  "image_size": [
+   3762,
+   2004
+  ],
+  "bbox_frac": [
+   0.0,
+   0.5,
+   1.0,
+   1.0
+  ],
+  "bbox_px": [
+   0,
+   1002,
+   3762,
+   2004
+  ],
+  "note": "panel (c) MEASURED-HIL VALIDATION SETUP (whole bottom panel)"
+ },
+ {
+  "name": "fig01_C_prevA.png",
+  "source": "/workspace/fbg-figures/prev/A/Fig01.png",
+  "image_size": [
+   3762,
+   2004
+  ],
+  "bbox_frac": [
+   0.0,
+   0.5,
+   1.0,
+   1.0
+  ],
+  "bbox_px": [
+   0,
+   1002,
+   3762,
+   2004
+  ],
+  "note": "panel (c) MEASURED-HIL VALIDATION SETUP (whole bottom panel)"
+ },
+ {
+  "name": "fig05_A.png",
+  "source": "/workspace/fbg-figures/orig/Fig05.png",
+  "image_size": [
+   3730,
+   2008
+  ],
+  "bbox_frac": [
+   0.0,
+   0.0,
+   0.617,
+   0.6
+  ],
+  "bbox_px": [
+   0,
+   0,
+   2301,
+   1204
+  ],
+  "note": "panel (a) E7a CLOSED-LOOP WLTP @70% 4-step pipeline"
+ },
+ {
+  "name": "fig05_A_prevA.png",
+  "source": "/workspace/fbg-figures/prev/A/Fig05.png",
+  "image_size": [
+   3730,
+   2008
+  ],
+  "bbox_frac": [
+   0.0,
+   0.0,
+   0.617,
+   0.6
+  ],
+  "bbox_px": [
+   0,
+   0,
+   2301,
+   1204
+  ],
+  "note": "panel (a) E7a CLOSED-LOOP WLTP @70% 4-step pipeline"
+ },
+ {
+  "name": "fig06_C.png",
+  "source": "/workspace/fbg-figures/orig/Fig06.png",
+  "image_size": [
+   3742,
+   2014
+  ],
+  "bbox_frac": [
+   0.0,
+   0.695,
+   1.0,
+   0.945
+  ],
+  "bbox_px": [
+   0,
+   1399,
+   3742,
+   1903
+  ],
+  "note": "panel (c) WHAT THE CLAIM MEANS / DEPLOYMENT BOUNDARIES"
+ },
+ {
+  "name": "fig06_C_prevA.png",
+  "source": "/workspace/fbg-figures/prev/A/Fig06.png",
+  "image_size": [
+   3742,
+   2014
+  ],
+  "bbox_frac": [
+   0.0,
+   0.695,
+   1.0,
+   0.945
+  ],
+  "bbox_px": [
+   0,
+   1399,
+   3742,
+   1903
+  ],
+  "note": "panel (c) WHAT THE CLAIM MEANS / DEPLOYMENT BOUNDARIES"
+ },
+ {
+  "name": "fig02_A2.png",
+  "source": "/workspace/fbg-figures/orig/Fig02.png",
+  "image_size": [
+   3776,
+   2008
+  ],
+  "bbox_frac": [
+   0.0,
+   0.0,
+   0.752,
+   0.535
+  ],
+  "bbox_px": [
+   0,
+   0,
+   2839,
+   1074
+  ],
+  "note": "best-effort: panel (a) SHARED BACKBONE (no literal A2 label in FBG)"
+ },
+ {
+  "name": "fig02_A2_prevA.png",
+  "source": "/workspace/fbg-figures/prev/A/Fig02.png",
+  "image_size": [
+   3776,
+   2008
+  ],
+  "bbox_frac": [
+   0.0,
+   0.0,
+   0.752,
+   0.535
+  ],
+  "bbox_px": [
+   0,
+   0,
+   2839,
+   1074
+  ],
+  "note": "best-effort: panel (a) SHARED BACKBONE (no literal A2 label in FBG)"
+ },
+ {
+  "name": "fig03_B1.png",
+  "source": "/workspace/fbg-figures/orig/Fig03.png",
+  "image_size": [
+   3720,
+   2004
+  ],
+  "bbox_frac": [
+   0.0,
+   0.545,
+   0.472,
+   0.895
+  ],
+  "bbox_px": [
+   0,
+   1092,
+   1755,
+   1793
+  ],
+  "note": "best-effort: panel (b) IN-DOMAIN BENCHMARK (no literal B1 label in FBG)",
+  "caveat": "panel label (b) is clipped at the top edge of this crop; widen y0 upward if the label is needed"
+ },
+ {
+  "name": "fig03_B1_prevA.png",
+  "source": "/workspace/fbg-figures/prev/A/Fig03.png",
+  "image_size": [
+   3720,
+   2004
+  ],
+  "bbox_frac": [
+   0.0,
+   0.545,
+   0.472,
+   0.895
+  ],
+  "bbox_px": [
+   0,
+   1092,
+   1755,
+   1793
+  ],
+  "note": "best-effort: panel (b) IN-DOMAIN BENCHMARK (no literal B1 label in FBG)",
+  "caveat": "panel label (b) is clipped at the top edge of this crop; widen y0 upward if the label is needed"
+ },
+ {
+  "name": "gold_att4_Figure_A2_positioning.png",
+  "source": "/workspace/t24u_gold/prev_all/att_4_92970599435c.png",
+  "note": "owner gold Figure A2 — alternative reading of \"Fig02 A2\""
+ }
+]

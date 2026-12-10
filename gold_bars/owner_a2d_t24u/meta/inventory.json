@@ -1,0 +1,366 @@
+[
+  {
+    "file": "att_10_44c9c80fd4cc.pptx",
+    "bytes": 66624,
+    "slide_px": [
+      580,
+      326
+    ],
+    "n_slides": 1,
+    "n_shapes": 444,
+    "guess": null,
+    "sample_texts": [
+      "Figure E1. Indicative Gantt chart of the remaining work packages",
+      "Month",
+      "1",
+      "3",
+      "5",
+      "7",
+      "9",
+      "11",
+      "13",
+      "15",
+      "17",
+      "19",
+      "21",
+      "23",
+      "1 – 6"
+    ]
+  },
+  {
+    "file": "att_11_3ccda8d40468.pptx",
+    "bytes": 67520,
+    "slide_px": [
+      580,
+      435
+    ],
+    "n_slides": 1,
+    "n_shapes": 284,
+    "guess": null,
+    "sample_texts": [
+      "Figure E2. Expected trust–performance frontier to be quantified in WP1",
+      "1.0",
+      "0.0",
+      "low",
+      "high",
+      "Consensus quality / trust level (to be measured)",
+      "Recovered energy / throughput",
+      "(normalised)",
+      "expected frontier (WP1):",
+      "as consensus quality rises",
+      "full cooperation",
+      "(trusted states)",
+      "local-sensing HOCBF",
+      "Hypothesis to be measured:",
+      "Higher consensus quality and trust enable more efficient cooperation,"
+    ]
+  },
+  {
+    "file": "att_12_9bfca10ab077.pptx",
+    "bytes": 37755,
+    "slide_px": [
+      580,
+      326
+    ],
+    "n_slides": 1,
+    "n_shapes": 252,
+    "guess": null,
+    "sample_texts": [
+      "Figure F1. Resources mapped to the remaining work packages",
+      "Resource",
+      "WP1",
+      "WP2",
+      "WP3",
+      "WP4",
+      "WP5",
+      "Status",
+      "Office, supervision",
+      "(PolyU EEE)",
+      "X",
+      "X",
+      "X",
+      "X",
+      "X"
+    ]
+  },
+  {
+    "file": "att_13_27349d3a548d.pptx",
+    "bytes": 130774,
+    "slide_px": [
+      580,
+      410
+    ],
+    "n_slides": 1,
+    "n_shapes": 1704,
+    "guess": null,
+    "sample_texts": [
+      "Figure F2. Block diagrams of the two simulation platforms used in the preliminary work",
+      "(a)  CoPEM vehicle–battery–V2X SIL",
+      "Scenario generator",
+      "Euro NCAP-inspired CCRs/CCRm/CCRb,",
+      "CPNCO-50, 6-vehicle fleet, 10,000+ runs",
+      "Vehicle",
+      "3-DOF + Pacejka tyres,",
+      "brake lag",
+      "Pacejka",
+      "Battery",
+      "2nd-order Thevenin ECM",
+      "V2X 802.11p + Byzantine injection",
+      "CoPEM controller, 100 Hz",
+      "trust consensus → Eco-TES → SAC",
+      "→ HOCBF-QP → regen / friction"
+    ]
+  },
+  {
+    "file": "att_1_02825adb9a1a.pptx",
+    "bytes": 802054,
+    "slide_px": [
+      1055,
+      1491
+    ],
+    "n_slides": 1,
+    "n_shapes": 450,
+    "guess": null,
+    "sample_texts": [
+      "a",
+      "Matched event schedules: same events, same durations, exchanged onsets",
+      "0.0",
+      "0.5",
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5",
+      "3.0",
+      "3.5",
+      "4.0",
+      "O → B",
+      "B → O",
+      "Occlusion (O)",
+      "Braking (B)"
+    ]
+  },
+  {
+    "file": "att_2_4e5de3383e41.pptx",
+    "bytes": 656096,
+    "slide_px": [
+      1491,
+      1055
+    ],
+    "n_slides": 1,
+    "n_shapes": 592,
+    "guess": null,
+    "sample_texts": [
+      "a",
+      "Geometry, index and characteristic ratios",
+      "Lead vehicle (Brake)",
+      "Lateral occluder (moving)",
+      "ego",
+      "b",
+      "-4",
+      "0",
+      "4",
+      "8",
+      "12",
+      "16",
+      "0 – 2.08",
+      "2.08 – 4.17",
+      "4.17 – 10"
+    ]
+  },
+  {
+    "file": "att_3_d14b02646845.pptx",
+    "bytes": 161758,
+    "slide_px": [
+      1491,
+      1055
+    ],
+    "n_slides": 1,
+    "n_shapes": 361,
+    "guess": null,
+    "sample_texts": [
+      "a",
+      "Rule policy",
+      "Visible?",
+      "Lead braking?",
+      "Yes",
+      "0",
+      "Yes",
+      "No",
+      "Hold last command (memory)",
+      "No",
+      "Town10",
+      "−0.5350 m",
+      "Town05",
+      "−0.5929 m",
+      "b"
+    ]
+  },
+  {
+    "file": "att_4_92970599435c.pptx",
+    "bytes": 64600,
+    "slide_px": [
+      580,
+      435
+    ],
+    "n_slides": 1,
+    "n_shapes": 585,
+    "guess": null,
+    "sample_texts": [
+      "Safety-focused control and formal methods",
+      "CBF / HOCBF safety filters",
+      "RSS formal safety model",
+      "predictive brake control (MPC)",
+      "Model-based and learning-based",
+      "vehicle control",
+      "adaptive AEB with friction estimate",
+      "eco-driving of CAVs",
+      "Data-driven coordination and prediction",
+      "MARL coordination (MADDPG, PPO)",
+      "spatio-temporal traffic predictors",
+      "THIS THESIS",
+      "trust-weighted consensus + robust SAC",
+      "+ HOCBF-QP on trusted states",
+      "+ energy-positive AEB"
+    ]
+  },
+  {
+    "file": "att_5_774dcc3d752e.pptx",
+    "bytes": 58887,
+    "slide_px": [
+      580,
+      435
+    ],
+    "n_slides": 1,
+    "n_shapes": 525,
+    "guess": null,
+    "sample_texts": [
+      "Figure B2. Research questions mapped onto the layered architecture of the thesis",
+      "RQ",
+      "Preliminary evidence",
+      "SYSTEM",
+      "VRCI architecture;",
+      "algorithm applicability",
+      "RQ1",
+      "[3]",
+      "TRUST",
+      "plausibility gate,",
+      "trust-weighted consensus,",
+      "RQ2",
+      "[82], [87]",
+      "LEARN",
+      "Byzantine-robust"
+    ]
+  },
+  {
+    "file": "att_6_293369e04bd6.pptx",
+    "bytes": 98524,
+    "slide_px": [
+      580,
+      326
+    ],
+    "n_slides": 1,
+    "n_shapes": 887,
+    "guess": null,
+    "sample_texts": [
+      "Figure C1. Integrated architecture of the thesis (trust → learn → certify → actuate)",
+      "for vehicle–road–cloud cooperative driving",
+      "RSU",
+      "V2X broadcasts (DSRC / C-V2X)",
+      "RSU / edge / cloud data, onboard sensors",
+      "Battery states: SOC, temperature, SOH",
+      "(optional: FBG internal temperature)",
+      "battery-boundary prediction (Eco-TES)",
+      "SOC",
+      "Temperature",
+      "SOH",
+      "FBG",
+      "(optional)",
+      "VEHICLE–ROAD–CLOUD INPUTS",
+      "plausibility"
+    ]
+  },
+  {
+    "file": "att_7_813f548d2b48.pptx",
+    "bytes": 73955,
+    "slide_px": [
+      580,
+      435
+    ],
+    "n_slides": 1,
+    "n_shapes": 468,
+    "guess": null,
+    "sample_texts": [
+      "Figure C2. Evidence ladder used in this research",
+      "Level",
+      "Evidence context",
+      "Platform / instrument",
+      "Status",
+      "6",
+      "planned (WP4)",
+      "5",
+      "planned (WP4)",
+      "4",
+      "done [20], [86]",
+      "3",
+      "done [87]",
+      "2",
+      "done [82]"
+    ]
+  },
+  {
+    "file": "att_8_571637261e41.pptx",
+    "bytes": 38705,
+    "slide_px": [
+      580,
+      435
+    ],
+    "n_slides": 1,
+    "n_shapes": 248,
+    "guess": null,
+    "sample_texts": [
+      "Figure D1. Headline results across the three core studies",
+      "|change|, 1 # = 4 %",
+      "Collision rate, CoDAIC",
+      "(2.85% → 0.98%)",
+      "−65.6%",
+      "Throughput, CoDAIC",
+      "(1,440 → 2,033 veh/h)",
+      "+41.2%",
+      "Intersection deadlocks, CoDAIC",
+      "(12 → 0 /100)",
+      "−100%",
+      "Mean travel time, SUMO",
+      "(111.9 → 58.2 s)",
+      "−48.0%",
+      "Collision rate, CoPEM"
+    ]
+  },
+  {
+    "file": "att_9_8b680fbc622b.pptx",
+    "bytes": 114874,
+    "slide_px": [
+      580,
+      326
+    ],
+    "n_slides": 1,
+    "n_shapes": 696,
+    "guess": null,
+    "sample_texts": [
+      "Figure D2. Comparative results from VRCI, CoDAIC and CoPEM",
+      "(a)",
+      "0",
+      "10",
+      "20",
+      "30",
+      "40",
+      "10.51%",
+      "14.40%",
+      "19.40%",
+      "25.73%",
+      "33.98%",
+      "Delay reduction (%)",
+      "(b)",
+      "CoDAIC in SUMO 1.18, 1,100 veh/h per approach, 5 seeds"
+    ]
+  }
+]

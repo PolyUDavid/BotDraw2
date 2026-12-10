@@ -1,0 +1,45 @@
+# OS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*~
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Generated decks — never commit figure PPTX
+*.pptx
+*.ppt
+# Owner A2D gold exemplars (t24u) are reference decks, not generated output.
+!gold_bars/owner_a2d_t24u/pptx/*.pptx
+
+# OCR gate cache written when FIG_ROOT is the repo
+.ocr_cache/
+
+# Generated gate reports and onboard proof (do not commit)
+qa/
+
+# Secrets and private local trees
+.env
+.env.*
+*.pem
+*.key
+credentials/
+secrets/
+private/
+paper_data/
+user_feedback_*/
