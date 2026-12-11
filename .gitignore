@@ -43,3 +43,7 @@ secrets/
 private/
 paper_data/
 user_feedback_*/
+
+# NexusPredict accepted example decks (teaching gold), not generated batch output.
+!examples/nexus_fig01_v14/*.pptx
+!examples/nexus_fig02_v7/*.pptx

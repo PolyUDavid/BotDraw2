@@ -5,8 +5,9 @@ description: >-
   校审, panel-block-detail, nn-heatmap-layout, forbid-reuse-1to1, bend match,
   visual-layout-harmony, t46u whitespace, t47u T-junction, t48u progressive
   heatmaps, Daniel t49u fork/heatmap blocks/Panel C, t50u
-  scientific-layout-theory, t51u chassis_callout_tip_ok). Runtime: botdraw once.
-  Fig03+ ~60 figs: quality-first serious 1:1, speed secondary.
+  scientific-layout-theory, t51u chassis_callout_tip_ok,
+  nexus-fast-1to1 after Fig1 v14/Fig2 v7). Runtime: botdraw once.
+  Quality-first 1:1; after gold accept, ≤10 min/fig via measure-once path.
 ---
 # quality-merge
 
@@ -24,3 +25,7 @@ Daniel t48u 门禁：`fbg_input_topology_ok` · `heatmap_progressive_ok`，并�
 Daniel t49u 门禁：`recommended_fork_clean_ok` · `polyline_text_clearance_ok` · `heatmap_ppt_blocks_ok` · `guardian_nn_vertical_ok` · `validation_bullet_layout_ok` · `panel_c_rtd_box_ok` · `chassis_triple_arrow_ok`。Recommended 一根茎到三张卡片，禁止中杠/侧边多余箭头（t47u 三头仍然有效）；Inverse Head→ECTM / Q_rev / ε_pl 不压字；热图为 PPT 分层二维色块，颗粒可选，两组仍循序渐进；Guardian NN 与 FBG input 在画框下部；Validation 子弹更大、更紧、留白更少；Panel C 车下独立 RTD/温度计盒子；Chassis 到右侧面板的三支箭头不叠。这不是 Kevin 的同类型字号与叠图 t49u。清单 `gold_bars/fig01_t49u_arrow_heatmap_panelc/README.md`。擦掉重画不改。不重建图。
 Daniel t50u 门禁：`sibling_panel_scale_ok` · `validation_match_output_scale_ok` · `bullet_type_scale_ok` · `band_aspect_ok` · `layout_theory_ok`。同角色三连尺度 ±10%；Validation 尺度对齐 Output；子弹水平且角色内一个字号；先加宽再拉高。`sibling_panel_scale_ok` 同时写在 visual-layout-harmony，阈值只在 scientific-layout-theory。清单 `gold_bars/fig01_validation_scale_layout_t50u/README.md`。t40u–t49u 不改。不重建图。
 Daniel t51u 门禁：`chassis_callout_tip_ok`。Panel A 的 RTD / 多点 T / 稀疏 ε 尖落在量到的传感器或光纤点上，尖心质心写入 `diag/<fig>_chassis_callout_tips.json` 并列入 `measure_json[]`。阈值在 nn-heatmap-layout，并由 forbid-reuse-1to1 引用。清单 `gold_bars/fig01_chassis_callout_tips_t51u/README.md`。t40u 参照、t41u 线束尾、t46u Panel B 尖、Daniel t49u 的盒子和三支箭头仍然有效。不重建图。
+
+## NexusPredict 快路径指针
+入口仍是 [botdraw](sand-workflow:botdraw)。批次操作合同：[paper-figure-nexus-fast-1to1](sand-workflow:paper-figure-nexus-fast-1to1)（量一次 / 画一次 / ≤10 分钟、完整 SBS、数据决策、soffice flock）。
+金标：`nexus_fig01_v14` · `nexus_fig02_v7`。不把门禁改成可选项；t49u 质量第一仍在。

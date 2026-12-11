@@ -1,3 +1,5 @@
+> 批次加速请改用 `prompts/DRAW_FAST_1TO1_zh.md`（Fig. 2 v7 金标 + ≤10 分钟）。本提示词保留 Fig. 1 v14 专精教学。
+
 # 画图提示词：画到 Fig. 1 v14 的精致度和质量
 
 把下面整段复制给已经装好 BotDraw2 的 Grok Bot。

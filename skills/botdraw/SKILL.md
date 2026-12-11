@@ -9,6 +9,8 @@ description: >-
   clean Recommended T-fork, polyline clearance, PPT heatmap blocks, Panel C.
   Daniel t50u scientific-layout-theory (sibling panel scale ±10%).
   Daniel t51u chassis_callout_tip_ok on Panel A sensor/fibre loci.
+  Sofia NexusPredict: Fig1 v14 + Fig2 v7 gold; ≤10 min/fig measure-once
+  path in paper-figure-nexus-fast-1to1; parallel builders OK, soffice flock.
   Runtime botdraw once. Wipe-not-reuse unchanged.
 ---
 # botdraw — 主入口
@@ -49,5 +51,11 @@ Daniel t49u：同一条加载。Recommended 一根茎到三张卡片，禁止中
 - A2D：[a2d-gold-refine](sand-workflow:paper-figure-a2d-gold-refine) + `gold_bars/owner_a2d_t24u/`
 - t12–t19：MSO / OCR / textbox / chart labels / containment
 
+## NexusPredict 快路径（Fig. 1 v14 · Fig. 2 v7）
+金标下限：`gold_bars/nexus_fig01_v14/` 与 `gold_bars/nexus_fig02_v7/`（主人：「这套标准非常好」「现在画的很好」）。
+操作合同：[paper-figure-nexus-fast-1to1](sand-workflow:paper-figure-nexus-fast-1to1) — **如何量 / 如何画 / 如何更快（≤10 分钟）**；数据决策见同技能与 [paper-figure-data-provenance](sand-workflow:paper-figure-data-provenance)。
+Fig. 1 专条仍见 [paper-figure-nexus-fig01-v14](sand-workflow:paper-figure-nexus-fig01-v14)。
+**不放松 1:1。** t49u「质量第一」仍在；快只等于量一次→画一次→一张完整 SBS，外加可并行写 PPTX、`tools/soffice_locked.sh` 串行渲染。禁止复用他图坐标。Runtime 仍只加载本技能一次。
+
 ## Catalog
-quality-merge · throughput · workflow-edges · native-ppt-arrows · arrow-proofread · arrow-proportion · panel-block-detail · nn-heatmap-layout · forbid-reuse-1to1 · visual-layout-harmony · scientific-layout-theory · layout-gates · a2d-gold-refine · containment · textbox-adapt · chart-label-boxes · ocr-proportion · mso-fidelity · illustrator-layer-trace · scene-ui · …（Runtime 不逐条加载）
+quality-merge · nexus-fast-1to1 · nexus-fig01-v14 · throughput · workflow-edges · native-ppt-arrows · arrow-proofread · arrow-proportion · panel-block-detail · nn-heatmap-layout · forbid-reuse-1to1 · visual-layout-harmony · scientific-layout-theory · layout-gates · a2d-gold-refine · containment · textbox-adapt · chart-label-boxes · ocr-proportion · mso-fidelity · illustrator-layer-trace · scene-ui · …（Runtime 不逐条加载）

@@ -32,7 +32,7 @@ Runtime 仍只加载 [botdraw](sand-workflow:botdraw) 一次。
 6. **定叠放，再画一次。** 从后到前：背景场景 → 面板框 → 分区卡 → 内层小卡 → 多层 icon → 连线加原生 PPT 箭头 → 文字和 OMML。一个 builder 按这个顺序落笔。
 7. **只改被点名的面板。** 主人说某一侧已经对齐，就不要动它。v14 只改了 B 的公式和三维，A、C、D 保持不动。
 8. **一张完整对比。** 每次重绘结束后，给主人一张完整全图对比：左 ORIG，右新图。不要只给局部裁切。
-9. **确认后再下一张，再上传。** 主人没确认，不上传云盘，不开始 Fig. 2 以后。
+9. **确认后再下一张，再上传（默认）。** 主人没确认，不上传云盘。若主人已接受金标并要求加速批次，改走 [paper-figure-nexus-fast-1to1](sand-workflow:paper-figure-nexus-fast-1to1)：仍禁止复用坐标，但可并行写多张；上传听主人当下指示。
 
 ## v14 做成的工艺
 
@@ -72,3 +72,6 @@ Runtime 仍只加载 [botdraw](sand-workflow:botdraw) 一次。
 - 一个可编辑 `out_A/<FigID>.pptx`
 - 一张完整对比图，左 ORIG，右新图
 - 不把未确认的图传到云盘
+
+## 与 fast-1to1 的关系
+Fig. 1 v14 仍是精致度金标之一。Fig. 2 v7 接受后，批次操作（≤10 分钟、并行写 PPTX、soffice flock、数据决策）收口到 [paper-figure-nexus-fast-1to1](sand-workflow:paper-figure-nexus-fast-1to1) 与 `gold_bars/nexus_fig02_v7/`。本技能保留 Fig. 1 专有 OMML/三维细则；不要为了赶时跳过这些细则。

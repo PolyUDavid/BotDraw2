@@ -19,3 +19,9 @@ description: >-
 5. 单图空转（大量 tool calls 无 SBS/无质量进展）→ 停，整图重画，不「磨洋工」。
 
 历史吞吐（多图/时、<1h 一批）= 能力上限参考，**质量不达标不得用速度当借口交差**。
+
+## NexusPredict 节拍（主人 2026-12-11）
+Fig. 2 v7 接受后：剩余图目标 **≤10 分钟/张**，质量接近 v7。
+落地：[paper-figure-nexus-fast-1to1](sand-workflow:paper-figure-nexus-fast-1to1)。
+允许并行写多张 PPTX；LibreOffice 必须 `tools/soffice_locked.sh` 串行。
+禁止用速度当借口省略 OMML / 原生箭头 / 完整 SBS / 本图 ORIG 临摹。

@@ -28,3 +28,6 @@ Companion: [paper-figure-quality-merge](sand-workflow:paper-figure-quality-merge
 ## Gate before draw / freeze
 Full hierarchical plan before Drawer.
 PASS needs t48u OCR + t49u `layout_type_shape_gate` + indistinguishable SBS.
+
+## NexusPredict
+量一次的字段清单与时间盒见 [paper-figure-nexus-fast-1to1](sand-workflow:paper-figure-nexus-fast-1to1)。量完停；设计贝塞尔必须过锚点，不替代比例测量。
